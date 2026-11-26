@@ -270,9 +270,53 @@ html[data-theme="dark"][data-design="console"] {
       margin-right: 0;
     }
 
+    // Header: logo and links stack instead of colliding as floats
+    .nav .container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.25em 1em;
+      padding-top: 0.75em;
+      padding-bottom: 0.75em;
+    }
+
+    .logo,
+    .navbar {
+      float: none;
+    }
+
+    .logo {
+      margin: 0;
+      font-size: 16px;
+    }
+
+    .navbar {
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar li:first-child {
+      padding-left: 0;
+    }
+
+    .nav,
+    .site-header {
+      min-height: 0;
+    }
+
+    // Post list: single column, long titles wrap instead of overflowing
     .post-item {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       row-gap: 0.2em;
+    }
+
+    .post-item > * {
+      min-width: 0;
+    }
+
+    .post-item .article-title {
+      overflow-wrap: anywhere;
     }
 
     .post-item .date-label {
@@ -282,6 +326,21 @@ html[data-theme="dark"][data-design="console"] {
 
     .post-actions {
       text-align: left;
+    }
+
+    // Post content: tables scroll sideways rather than squashing columns
+    .post-content table,
+    .page table {
+      display: block;
+      max-width: 100%;
+      overflow-x: auto;
+      table-layout: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .post-content,
+    .page {
+      overflow-wrap: break-word;
     }
   }
 }
