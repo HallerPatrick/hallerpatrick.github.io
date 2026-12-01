@@ -6,6 +6,7 @@ title_prefix: "Residual Stream"
 title: "An Appreciation of the Backbone of every LLM"
 comments: false
 published: true
+cover: "/assets/images/residuals/social-card.png"
 description: "Why an LLM is better understood as a stack of layers enriching one shared hidden state, and what Hyper-Connections, mHC, Attention Residuals and looped models change about it."
 keywords: "Residual Stream, Transformers, Hyper-Connections, mHC, Attention Residuals, AttnRes, Looped Language Models, Layer Pruning"
 ---
