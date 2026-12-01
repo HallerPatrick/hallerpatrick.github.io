@@ -60,4 +60,5 @@ exclude:
   - "changelog.md"
   - "script"
   - "vendor"
-  - "thinkspace.gemspec"
+  - "PRODUCT.md"
+  - "design-explorations"
